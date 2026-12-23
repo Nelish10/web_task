@@ -1,0 +1,302 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Explorer - Discover The World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">✈ TravelExplorer</h1>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+            <button class="login-btn" onclick="openLogin()">
+                Login
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="small-heading">EXPLORE THE WORLD</span>
+
+            <h2>Travel Beyond<br>Your Imagination</h2>
+
+            <p>
+                Discover beautiful destinations, experience new cultures
+                and create unforgettable memories.
+            </p>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="search-input"
+                    placeholder="Where do you want to go?"
+                >
+                <button id="search-button">Explore Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <h2>Explore Your Interests</h2>
+        <p class="section-description">
+            Choose your favourite type of adventure.
+        </p>
+
+        <div class="category-list">
+            <button class="category-btn" data-category="All">🌍 All Places</button>
+            <button class="category-btn" data-category="Mountain">🏔 Mountains</button>
+            <button class="category-btn" data-category="Beach">🏖 Beaches</button>
+            <button class="category-btn" data-category="City">🏙 Cities</button>
+            <button class="category-btn" data-category="Adventure">🧗 Adventure</button>
+        </div>
+    </section>
+
+    <!-- Destinations -->
+    <section class="destinations" id="destinations">
+
+        <div class="section-title">
+            <span class="small-heading">TRAVEL INSPIRATION</span>
+            <h2>Popular Destinations</h2>
+            <p>Find your next favourite place to visit.</p>
+        </div>
+
+        <div class="destination-container">
+
+            <div class="destination-card" data-category="Mountain">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=700"
+                     alt="Beautiful mountains">
+
+                <div class="destination-info">
+                    <span class="location">🏔 Mountain</span>
+                    <h3>Swiss Alps</h3>
+                    <p>Explore beautiful mountains and peaceful nature.</p>
+                    <button class="explore-btn">Explore Place</button>
+                </div>
+            </div>
+
+            <div class="destination-card" data-category="Beach">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=700"
+                     alt="Beautiful beach">
+
+                <div class="destination-info">
+                    <span class="location">🏖 Beach</span>
+                    <h3>Maldives</h3>
+                    <p>Enjoy crystal-clear water and sunny beaches.</p>
+                    <button class="explore-btn">Explore Place</button>
+                </div>
+            </div>
+
+            <div class="destination-card" data-category="City">
+                <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=700"
+                     alt="New York city">
+
+                <div class="destination-info">
+                    <span class="location">🏙 City</span>
+                    <h3>New York</h3>
+                    <p>Discover a city full of lights and excitement.</p>
+                    <button class="explore-btn">Explore Place</button>
+                </div>
+            </div>
+
+            <div class="destination-card" data-category="Adventure">
+                <img src="https://images.unsplash.com/photo-1464278533981-50106e6176b1?w=700"
+                     alt="Mountain adventure">
+
+                <div class="destination-info">
+                    <span class="location">🧗 Adventure</span>
+                    <h3>Mount Everest</h3>
+                    <p>Experience the beauty of the Himalayas.</p>
+                    <button class="explore-btn">Explore Place</button>
+                </div>
+            </div>
+
+            <div class="destination-card" data-category="City">
+                <img src="https://images.unsplash.com/photo-1548013146-72479768bada?w=700"
+                     alt="Taj Mahal">
+
+                <div class="destination-info">
+                    <span class="location">🏙 Culture</span>
+                    <h3>Agra</h3>
+                    <p>Explore historical architecture and culture.</p>
+                    <button class="explore-btn">Explore Place</button>
+                </div>
+            </div>
+
+            <div class="destination-card" data-category="Beach">
+                <img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=700"
+                     alt="Tropical island">
+
+                <div class="destination-info">
+                    <span class="location">🏖 Beach</span>
+                    <h3>Bali</h3>
+                    <p>Relax on tropical beaches and enjoy nature.</p>
+                    <button class="explore-btn">Explore Place</button>
+                </div>
+            </div>
+
+        </div>
+
+        <p id="no-results">No destinations found. Try another search.</p>
+
+    </section>
+
+    <!-- Travel Packages -->
+    <section class="packages" id="packages">
+        <div class="section-title">
+            <span class="small-heading">TRAVEL WITH US</span>
+            <h2>Our Travel Packages</h2>
+            <p>Choose a package for your next journey.</p>
+        </div>
+
+        <div class="package-container">
+
+            <div class="package-card">
+                <h3>Basic Trip</h3>
+                <h2>$199</h2>
+                <p>Perfect for short holidays.</p>
+                <ul>
+                    <li>✓ 2 Days Accommodation</li>
+                    <li>✓ Local Sightseeing</li>
+                    <li>✓ Basic Travel Guide</li>
+                </ul>
+                <button onclick="showPackage('Basic Trip')">Choose Plan</button>
+            </div>
+
+            <div class="package-card featured">
+                <span class="popular">POPULAR</span>
+                <h3>Standard Trip</h3>
+                <h2>$399</h2>
+                <p>Enjoy a comfortable journey.</p>
+                <ul>
+                    <li>✓ 5 Days Accommodation</li>
+                    <li>✓ Guided City Tour</li>
+                    <li>✓ Breakfast Included</li>
+                </ul>
+                <button onclick="showPackage('Standard Trip')">Choose Plan</button>
+            </div>
+
+            <div class="package-card">
+                <h3>Premium Trip</h3>
+                <h2>$699</h2>
+                <p>Enjoy a luxurious experience.</p>
+                <ul>
+                    <li>✓ 7 Days Accommodation</li>
+                    <li>✓ Private Tour Guide</li>
+                    <li>✓ Premium Services</li>
+                </ul>
+                <button onclick="showPackage('Premium Trip')">Choose Plan</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <div class="about-content">
+            <span class="small-heading">WHO WE ARE</span>
+            <h2>Making Every Journey Special</h2>
+
+            <p>
+                Travel Explorer is a travel discovery platform designed
+                to help people find amazing places around the world.
+                From peaceful beaches to exciting mountain adventures,
+                we bring travel inspiration to your fingertips.
+            </p>
+
+            <button onclick="location.href='#destinations'">
+                Discover More
+            </button>
+        </div>
+
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=900"
+                 alt="Beautiful travel destination">
+        </div>
+    </section>
+
+    <!-- Login -->
+    <div id="overlay" onclick="closeLogin()">
+        <div class="login-wrapper" onclick="event.stopPropagation()">
+
+            <button class="close-btn" onclick="closeLogin()">×</button>
+
+            <h1>✈ TravelExplorer</h1>
+            <h2>Welcome Back!</h2>
+            <p>Login to explore your next adventure.</p>
+
+            <form id="login-form">
+                <label for="login-email">Email Address</label>
+                <input type="email" id="login-email"
+                       placeholder="Enter your email" required>
+
+                <label for="login-password">Password</label>
+                <input type="password" id="login-password"
+                       placeholder="Enter your password" required>
+
+                <button type="submit">Login</button>
+            </form>
+
+            <p>New here?
+                <a href="#" onclick="switchToSignup(event)">Create Account</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Signup -->
+    <div id="overlay-signup" onclick="closeSignup()">
+        <div class="login-wrapper" onclick="event.stopPropagation()">
+
+            <button class="close-btn" onclick="closeSignup()">×</button>
+
+            <h1>✈ TravelExplorer</h1>
+            <h2>Create Account</h2>
+            <p>Join us and start exploring.</p>
+
+            <form id="signup-form">
+                <label for="signup-email">Email Address</label>
+                <input type="email" id="signup-email"
+                       placeholder="Enter your email" required>
+
+                <label for="signup-password">Password</label>
+                <input type="password" id="signup-password"
+                       placeholder="Create a password" required>
+
+                <label for="confirm-password">Confirm Password</label>
+                <input type="password" id="confirm-password"
+                       placeholder="Confirm your password" required>
+
+                <button type="submit">Register</button>
+            </form>
+
+            <p>Already have an account?
+                <a href="#" onclick="switchToLogin(event)">Login</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <h2>✈ TravelExplorer</h2>
+        <p>Discover the world. Experience life.</p>
+        <p>© 2026 TravelExplorer. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
